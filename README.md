@@ -15,6 +15,9 @@ As 1 of 4 programmers, my contributions included:
 * Docker compose deployment
 * Initial Architecture template (file and folder structure)
 
+##
+[![View on GitHub](https://img.shields.io/badge/View%20on-GitHub-black?logo=github)](https://github.com/jasonbussiere/Barflow)
+
 ## Tech Stack Used
 [![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
@@ -30,6 +33,7 @@ As 1 of 4 programmers, my contributions included:
 <img width="2551" height="1320" alt="image_discount_page" src="https://github.com/user-attachments/assets/5bce0aaa-d899-489f-a9fc-4a2f952d9b53" />
 
 
+##
 [![View on GitHub](https://img.shields.io/badge/View%20on-GitHub-black?logo=github)](https://github.com/jasonbussiere/Barflow)
 
 
