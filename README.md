@@ -11,8 +11,8 @@ As 1 of 4 programmers, my contributions included:
   * Backend:
     - order service
     - discount service
-* Cloud database manahement
-* Docker compose deployment
+* Cloud database management
+* Docker compose containerization of the frontend, backend services and API gateway
 * Initial Architecture template (file and folder structure)
 
 
@@ -25,11 +25,13 @@ As 1 of 4 programmers, my contributions included:
 [![FastAPI](https://img.shields.io/badge/FastAPI-009485.svg?logo=fastapi&logoColor=white)](#)
 [![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=Pydantic&logoColor=white)](#)
 [![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)](#)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
+[![nginx](https://img.shields.io/badge/nginx-009639?logo=nginx&logoColor=fff)](#)
 
 ## View
 [![View on GitHub](https://img.shields.io/badge/View%20on-GitHub-black?logo=github)](https://github.com/jasonbussiere/Barflow)
 
-## Screenshots
+## Screenshots of Frontend Discount Page & Order Cart
 <img width="2549" height="1270" alt="image_order_cart" src="https://github.com/user-attachments/assets/c5dd5fc9-f41c-43d0-b45a-f21abb5fe558" />
 <img width="2551" height="1320" alt="image_discount_page" src="https://github.com/user-attachments/assets/5bce0aaa-d899-489f-a9fc-4a2f952d9b53" />
 
