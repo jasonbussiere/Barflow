@@ -15,18 +15,19 @@ As 1 of 4 programmers, my contributions included:
 * Docker compose deployment
 * Initial Architecture template (file and folder structure)
 
-##
-[![View on GitHub](https://img.shields.io/badge/View%20on-GitHub-black?logo=github)](https://github.com/jasonbussiere/Barflow)
+
 
 ## Tech Stack Used
 [![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
-
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009485.svg?logo=fastapi&logoColor=white)](#)
 [![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=Pydantic&logoColor=white)](#)
 [![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)](#)
+
+## View
+[![View on GitHub](https://img.shields.io/badge/View%20on-GitHub-black?logo=github)](https://github.com/jasonbussiere/Barflow)
 
 ## Screenshots
 <img width="2549" height="1270" alt="image_order_cart" src="https://github.com/user-attachments/assets/c5dd5fc9-f41c-43d0-b45a-f21abb5fe558" />
